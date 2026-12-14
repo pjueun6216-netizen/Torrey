@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>책상 위의 1년 · A Year on My Desk</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: #eee; min-height: 100vh; display: flex; flex-direction: column;
+      background-color: #070b1f;
+      background-image:
+        radial-gradient(1px 1px at 10% 20%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 30% 70%, #fff 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 55% 15%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 75% 40%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 90% 80%, #fff 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 20% 90%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 65% 60%, #cadcfc 50%, transparent 51%),
+        radial-gradient(1px 1px at 42% 35%, #cadcfc 50%, transparent 51%),
+        radial-gradient(ellipse at 50% 45%, #1a2450 0%, #070b1f 70%);
+      background-size: 300px 300px, 260px 260px, 340px 340px, 280px 280px, 320px 320px, 360px 360px, 240px 240px, 310px 310px, 100% 100%;
+    }
+    header { padding: 28px 20px 4px; text-align: center; }
+    .label { font-size: 0.8rem; color: #ef9f27; letter-spacing: 0.08em; }
+    h1 { font-size: 1.8rem; font-weight: 700; margin-top: 6px; }
+    .en { font-style: italic; color: #cadcfc; margin-top: 2px; }
+    .artist { margin-top: 8px; font-size: 0.85rem; color: #8a93b8; }
+    model-viewer { width: 100%; flex: 1; min-height: 62vh; background: transparent; --poster-color: transparent; }
+    .ar-button {
+      position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%);
+      padding: 14px 28px; border: none; border-radius: 999px;
+      background: #ef9f27; color: #1a1205; font-size: 1rem; font-weight: 700;
+      cursor: pointer; box-shadow: 0 4px 18px rgba(239,159,39,0.45); white-space: nowrap;
+    }
+    .statement { padding: 18px 22px 8px; max-width: 640px; margin: 0 auto; font-size: 0.95rem; line-height: 1.75; color: #c4cae0; }
+    .hint { text-align: center; font-size: 0.8rem; color: #6c7499; padding: 8px 0 28px; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="label">WEB AR · 기말 프로젝트</p>
+    <h1>책상 위의 1년</h1>
+    <p class="en">A Year on My Desk</p>
+    <p class="artist">박주은 · 20261960</p>
+  </header>
+
+  <model-viewer
+    src="model.glb"
+    ios-src="model.usdz"
+    alt="태양 주위를 공전하는 작은 행성이 있는 태양계 모형"
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    ar-scale="auto"
+    camera-controls
+    camera-orbit="30deg 70deg auto"
+    touch-action="pan-y"
+    autoplay
+    shadow-intensity="1"
+    exposure="1">
+    <button slot="ar-button" class="ar-button">📱 내 책상 위에 올려보기 (AR)</button>
+  </model-viewer>
+
+  <p class="statement">
+    하루, 1년, 수십억 년. 우리가 체감할 수 없는 거대한 우주의 시간을 손바닥만 한 크기로 줄여 책상 위에 올려두었다.
+    행성은 10초마다 한 번씩 태양 주위를 돌며 '1년'을 반복한다. 지나가 버리는 시간이 아니라, 되돌아오는 순환의 시간이다.
+  </p>
+  <p class="hint">휴대폰으로 접속한 뒤 버튼을 누르고 책상이나 바닥을 비춰보세요.</p>
+</body>
+</html>
